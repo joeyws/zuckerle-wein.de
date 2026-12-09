@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8" />
   <title>Schweickhardt</title>
-  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,shrink-to-fit=no">
   <meta name="description" content="Wein und Weinbrand aus dem Zuckerle in Bad Cannstatt, aus handgelesene Trauben von ertragsreduzierten Reben, gereift im Barriquefass.">
   <meta name="keywords" content="wein, weinbrand, brandy, riesling, bad cannstatt, zuckerle, stuttgart">
   <meta name="robots" content="index,nofollow">
@@ -23,19 +22,20 @@
     header,footer{text-align:center;}
     
     .items{display:flex;align-items:flex-start;align-content:flex-start;align-items:stretch;flex-wrap:wrap;gap:var(--spacer);}
-    .item{position:relative;display:block;width:300px;padding:var(--spacer);min-height:300px;box-sizing:border-box;background:linear-gradient(135deg, #ddd 0, transparent 120%);}
+    .item{position:relative;display:block;width:300px;padding:var(--spacer);min-height:300px;box-sizing:border-box;background:linear-gradient(135deg, #eee 0, transparent 120%);}
     .item.rot{background:linear-gradient(135deg, #f67 0, transparent 120%);}
     .item.rose{background:linear-gradient(135deg, #fb9 0, transparent 120%);}
     .item.weiss{background:linear-gradient(135deg, #fed 0, transparent 120%);}
     .item img{max-width:100%;}
     .item .description,.item .description-2{display:block;margin-top:var(--spacer);}
-    .item .description-2,.item .alc,.item .liter{opacity:.4;}
     .item .alc,.item .liter,.item .price{display:block;}
     .item .alc{margin:1em 0;}
-    .item .alc::after{content:"\2009\0025vol";}
+    .item .alc::after{content:"\202F\0025vol";}
     .item .liter,.item .price{position:absolute;bottom:0;padding:var(--spacer);}
     .item .liter{left:0;}
-    .item .liter::after{content:"\2009\2113";}
+    .item .liter.liter span:nth-child(2){margin-left:30px;font-size:11px;opacity:.5;}
+    .item .liter span:nth-child(1)::after{content:"\202F\2113";}
+    .item .liter span:nth-child(2)::after{content:"\202F€/\2113";}
     .item .price{right:0;margin-top:var(--spacer);margin-left:var(--spacer);}
 
     .columns{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6em var(--spacer);}
@@ -68,56 +68,56 @@
     <span class="description">Premium-Rotwein trocken, 3-Sterne<br>Deutscher Qualitätswein</span>
     <span class="description-2">Mehrjährig im Barrique gereift<br>Johannisbeer- und Schlehen-Aromen<br>Ertragsreduzierte Weinstöcke</span>
     <span class="alc">13,5</span>
-    <span class="liter">0,75</span>
-    <span class="price">35 €</span>
+    <span class="liter"><span>0,75</span><span>46,67</span></span>
+    <span class="price">35&nbsp;€</span>
   </div>
   <div class="item rose">
     <span class="title">Lacerta aridus barrique&nbsp;2018</span>
     <span class="description">Premium-Rosé trocken, 3-Sterne<br>Deutscher Qualitätswein</span>
     <span class="description-2">Hergestellt im Saignée-Verfahren<br>Einjährig im Barrique gereift, Batonage im Barrique<br>Ertragsreduzierte Weinstöcke</span>
-    <span class="alc">13</span>
-    <span class="liter">0,375</span>
-    <span class="price">14 €</span>
+    <span class="alc">13,0</span>
+    <span class="liter"><span>0,375</span><span>37,33</span></span>
+    <span class="price">14&nbsp;€</span>
   </div>
   <div class="item rose">
     <span class="title">Lacerta aridus 2020</span>
     <span class="description">Premium-Rosé trocken, 3-Sterne<br>Deutscher Qualitätswein</span>
     <span class="description-2">Hergestellt im Saignée-Verfahren<br>Ertragsreduzierte Weinstöcke</span>
     <span class="alc">12,5</span>
-    <span class="liter">0,75</span>
-    <span class="price">18 €</span>
+    <span class="liter"><span>0,75</span><span>24,00</span></span>
+    <span class="price">18&nbsp;€</span>
   </div>
   <div class="item weiss">
     <span class="title">Papilio aridus 2020</span>
     <span class="description">Premium-Weißwein trocken, 2-Sterne<br>Deutscher Qualitätswein<br>Fruchtig im Geschmack</span>
     <span class="description-2">Ertragsreduzierte Weinstöcke</span>
     <span class="alc">12,5</span>
-    <span class="liter">0,75</span>
-    <span class="price">19 €</span>
+    <span class="liter"><span>0,75</span><span>25,33</span></span>
+    <span class="price">19&nbsp;€</span>
   </div>
   <div class="item weiss">
     <span class="title">Papilio aridus 2021</span>
     <span class="description">Premium-Weißwein trocken, 2-Sterne<br>Deutscher Qualitätswein<br>Wenig Säure</span>
     <span class="description-2">Ertragsreduzierte Weinstöcke</span>
     <span class="alc">12,5</span>
-    <span class="liter">0,75</span>
-    <span class="price">19 €</span>
+    <span class="liter"><span>0,75</span><span>25,33</span></span>
+    <span class="price">19&nbsp;€</span>
   </div>
   <div class="item weiss">
     <span class="title">Champuck BRUT<br>Grande Reserve</span>
     <span class="description">Blanc de Blancs<br>Herstellung im Champagnerverfahren<br>Fermentation en bouteille (Flaschengärung)</span>
     <span class="description-2">15-monatige Lagerung, anschließendes Degorgieren und finales Verkorken</span>
-    <span class="alc">14</span>
-    <span class="liter">0,75</span>
-    <span class="price">65 €</span>
+    <span class="alc">14,0</span>
+    <span class="liter"><span>0,75</span><span>86,67</span></span>
+    <span class="price">65&nbsp;€</span>
   </div>
   <div class="item weiss">
     <span class="title">Champuck BRUT<br>Grande Reserve</span>
     <span class="description">Blanc de Noires<br>Herstellung im Champagnerverfahren<br>Fermentation en bouteille (Flaschengärung)</span>
     <span class="description-2">15-monatige Lagerung, anschließendes Degorgieren und finales Verkorken</span>
-    <span class="alc">14</span>
-    <span class="liter">0,75</span>
-    <span class="price">65 €</span>
+    <span class="alc">14,0</span>
+    <span class="liter"><span>0,75</span><span>86,67</span></span>
+    <span class="price">65&nbsp;€</span>
   </div>
 </div>
 
@@ -149,7 +149,7 @@
 
 <hr>
 <div style="text-align:center;">
-  <h2>Bestellung</h2>
+  <h2>Bestellungen</h2>
   <p>
     Bestellungen nehmen wir gerne telefonisch unter <a class="phone"></a><br>
     oder per Mail an <a class="email"></a> entgegen.
@@ -185,12 +185,12 @@
 </main>
 <hr>
 <footer>
-  <h3>Kontakt</h3>
+  <h2>Kontakt</h2>
   <p>Bernd Schweickhardt<br><span id="address1"></span><br><span id="address2"></span></p>
   <p><a class="phone"></a><br><a class="email"></a></p>
   <p><a href="https://www.instagram.com/schweickhardt_wein_brand_sekt/">Instagram</a></p>
   <hr>
-  <p style="text-align:center;font-size:13px;color:#999;line-height:1.2em;">Wir verwenden keine Cookies und kein Tracking. Unser Hoster GitHub (USA) verarbeitet beim Seitenaufruf Server-Logdaten wie die IP-Adresse (berechtigtes Interesse); Rechte dazu richten Sie bitte an GitHub. Bestell- und Kontaktdaten nutzen wir nur zur Abwicklung Ihrer Anfrage und speichern sie, solange gesetzlich nötig. Ihre Rechte: Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch. Beschwerden: Landesbeauftragter für Datenschutz BW</a></p>
+  <p style="text-align:center;font-size:13px;color:#666;line-height:1.2em;">Wir verwenden keine Cookies und kein Tracking. Unser Hoster GitHub (USA) verarbeitet beim Seitenaufruf Server-Logdaten wie die IP-Adresse (berechtigtes Interesse); Rechte dazu richten Sie bitte an GitHub. Bestell- und Kontaktdaten nutzen wir nur zur Abwicklung Ihrer Anfrage und speichern sie, solange gesetzlich nötig. Ihre Rechte: Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch. Beschwerden: Landesbeauftragter für Datenschutz BW</a></p>
 </footer>
 
 </div>
