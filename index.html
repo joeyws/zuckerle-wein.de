@@ -8,7 +8,7 @@
   <meta name="robots" content="index,nofollow">
   <style>
     /* RESET */*{font-kerning:normal;}html{height:100%;}html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,hr,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,input,textarea,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,details,embed,figure,figcaption,footer,header,hgroup,menu,nav,output,ruby,section,summary,time,mark,audio,video,progress{margin:0;padding:0;border:0;font-size:100%;font:inherit;letter-spacing:inherit;color:inherit;vertical-align:baseline;background:transparent;}body{line-height:1;}table{border-collapse:collapse;border-spacing:0;}caption,th,td{text-align:left;font-weight:normal;vertical-align:middle;}q,blockquote{quotes:none;}q:before,q:after,blockquote:before,blockquote:after{content:"";}article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section,summary{display:block;}*{-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-text-size-adjust:none;-webkit-appearance:none;border-radius:0;-webkit-border-radius:0;box-sizing:content-box;font-smoothing:antialiased;-moz-osx-font-smoothing: grayscale;-moz-font-smoothing:antialiased;-webkit-font-smoothing:antialiased;}
-    :root{--spacer:10px;}
+    :root{--spacer:10px;--spacer-items:20px;}
     html,body{background:#fff;color:#000;font:normal normal 17px/1.3em serif;}
     h1{font-size:1.8em;display:inline-block;text-transform:uppercase;margin-bottom:10px;line-height:1em;}
     h2,h3{margin-bottom:1em;display:inline-table;}
@@ -21,29 +21,28 @@
     #content{padding:3em 20px 6em 20px;box-sizing:border-box;max-width:960px;margin:0 auto;}
     header,footer{text-align:center;}
     
-    .items{display:flex;align-items:flex-start;align-content:flex-start;align-items:stretch;flex-wrap:wrap;gap:var(--spacer);}
-    .item{position:relative;display:block;width:300px;padding:var(--spacer);min-height:300px;box-sizing:border-box;background:linear-gradient(135deg, #eee 0, transparent 120%);}
-    .item.rot{background:linear-gradient(135deg, #f67 0, transparent 120%);}
-    .item.rose{background:linear-gradient(135deg, #fb9 0, transparent 120%);}
-    .item.weiss{background:linear-gradient(135deg, #fed 0, transparent 120%);}
+    .items{display:block;columns:3 200px;column-gap:var(--spacer);}
+    .item{position:relative;margin-bottom:var(--spacer);border-radius:5px;display:block;border:1px solid #0002;padding:var(--spacer-items);box-sizing:border-box;break-inside:avoid;}
+    .item.rot{background:linear-gradient(-135deg, #d675, #fff 50%);}
+    .item.rose{background:linear-gradient(-135deg, #fb97, #fff 50%);}
+    .item.weiss{background:linear-gradient(-135deg, #fed5, #fff 50%);}
     .item img{max-width:100%;}
-    .item .description,.item .description-2{display:block;margin-top:var(--spacer);}
+    .item .description,.item .description-2{display:block;margin-top:var(--spacer-items);}
     .item .alc,.item .liter,.item .price{display:block;}
     .item .alc{margin:1em 0;opacity:.3;}
     .item .alc::after{content:"\202F\0025vol";}
-    .item .liter,.item .price{position:absolute;bottom:0;padding:var(--spacer);}
-    .item .liter{left:0;}
-    .item .liter.liter span:nth-child(2){margin-left:20px;font-size:13px;opacity:.3;}
+    .item .liter{position:absolute;left:var(--spacer-items);bottom:var(--spacer-items);}
+    .item .liter.liter span:nth-child(2){margin-left:var(--spacer-items);font-size:13px;opacity:.3;}
     .item .liter span:nth-child(1)::after{content:"\202F\2113";}
     .item .liter span:nth-child(2)::after{content:"\202F€/\2113";}
-    .item .price{right:0;margin-top:var(--spacer);margin-left:var(--spacer);}
+    .item .price{margin-top:var(--spacer-items);text-align:right;}
 
     .columns{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6em var(--spacer);}
     .columns>div{width:455px;max-width:100%;overflow-wrap:anywhere;}
     .columns img{max-width:100%;margin-bottom:var(--spacer);}
 
-    .fotos{font-size:0;line-height:0;display:flex;flex-wrap:wrap;gap:var(--spacer);justify-content:center;}
-    .fotos img{height:180px;vertical-align:middle;filter:saturate(.8);}
+    .fotos{display:block;columns:3 200px;column-gap:var(--spacer);filter:saturate(.8);}
+    .fotos img{width:100%;height:auto;margin-bottom:var(--spacer);display:block;}
   </style>
 </head>
 <body>
@@ -105,7 +104,7 @@
   </div>
   <div class="item weiss">
     <span class="title">Champuck BRUT<br>Grande Reserve</span>
-    <span class="description">Blanc de Blancs<br>Herstellung im Champagnerverfahren<br>Fermentation en bouteille (Flaschengärung)</span>
+    <span class="description">Blanc de Blancs<br>Fermentation en bouteille (Flaschengärung)</span>
     <span class="description-2">15-monatige Lagerung, anschließendes Degorgieren und finales Verkorken</span>
     <span class="alc">14,0</span>
     <span class="liter"><span>0,75</span><span>86,67</span></span>
@@ -113,7 +112,7 @@
   </div>
   <div class="item weiss">
     <span class="title">Champuck BRUT<br>Grande Reserve</span>
-    <span class="description">Blanc de Noires<br>Herstellung im Champagnerverfahren<br>Fermentation en bouteille (Flaschengärung)</span>
+    <span class="description">Blanc de Noires<br>Fermentation en bouteille (Flaschengärung)</span>
     <span class="description-2">15-monatige Lagerung, anschließendes Degorgieren und finales Verkorken</span>
     <span class="alc">14,0</span>
     <span class="liter"><span>0,75</span><span>86,67</span></span>
